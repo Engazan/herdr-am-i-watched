@@ -19,7 +19,7 @@ Supported agents: Claude Code, Codex, Gemini CLI. `RECIPE.md` has the full descr
 
 Ask your agent in Herdr:
 
-> Add the Herdr mod from https://github.com/<owner>/herdr-am-i-watched
+> Add the Herdr mod from https://github.com/Engazan/herdr-am-i-watched
 
 The agent copies `mods/am-i-watched/` to `~/.config/herdr-app/mods/` and runs `herdr-app check`.
 
