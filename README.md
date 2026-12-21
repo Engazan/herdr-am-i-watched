@@ -1,6 +1,6 @@
 # am-i-watched
 
-A mod for the Herdr desktop app. It shows an incognito icon at the right end of each agent pane header.
+A Herdr mod that tells you if an agent session sends telemetry. An incognito icon at the right end of each agent pane header shows the OpenTelemetry (OTel) status of Claude Code, Codex and Gemini CLI.
 
 ![Am I watched](preview.png)
 

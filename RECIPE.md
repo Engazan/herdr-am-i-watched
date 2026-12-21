@@ -1,8 +1,10 @@
 # Am I watched
 
-Each agent pane header shows an incognito icon at its right end. The icon is red
-when the agent in that pane sends OpenTelemetry. It is gray when no exporter is
-found or the status is unknown. A plain shell pane shows no icon.
+A telemetry indicator for agent panes. Each agent pane header shows an incognito
+icon at its right end. The icon is red when the agent in that pane sends
+telemetry through OpenTelemetry (OTel). It is gray when no exporter is found or
+the status is unknown. A plain shell pane shows no icon. It covers Claude Code,
+Codex and Gemini CLI.
 
 ![Am I watched](preview.png)
 
